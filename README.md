@@ -56,7 +56,7 @@ xdg-open index.html      # Linux
 
 # Option 2 (recommended): serve it so relative paths/fonts behave
 # exactly as in production
-python3 -m http.server 8000
+python -m http.server 8000
 # then visit http://localhost:8000
 
 # Option 3: Node alternative
